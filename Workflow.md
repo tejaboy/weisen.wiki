@@ -1,11 +1,5 @@
 WeiSen make use of the awesome JavaScript `async`, `await` and `Promise` methods. Hence, there are some important workflow that you have to follow when working with WeiSen.js.
 
-# Non Singleton Class
-
-As of writing, WeiSen (to be exact `_WeiSen()` is not a singleton class yet. Hence, to get things started, you always have to declare a global variable, `WeiSen` that is an object of the `_WeiSen()` class.
-
-*To be simple (if you do not understand), always start your code with the below format.*
-
 ```javascript
 WeiSen = new _WeiSen();
 ```
