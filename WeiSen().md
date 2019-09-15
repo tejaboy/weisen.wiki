@@ -1,5 +1,5 @@
-### _WeiSen()
-Category: Built-in Class
+### _WeiSen()  
+Category: Built-in Class  
 Brief Description: Singleton Class for WeiSen Engine. Use WeiSen() to access from outside of class.
 
 * **set_size(string height, string width)**  
