@@ -44,3 +44,19 @@ async function startGame()
 	await JingSen.say("Thank you for choosing WenSen.js!.");
 }
 ```
+
+## CSS
+
+The base CSS file should be enough. However, if you wishes to override the CSS file, you can easily do so by either changing the content in `src/css/WeiSen.css` or create your own CSS style sheet.
+
+### Override by external style sheet
+
+To override, make sure that your external style sheet is loaded after WeiSen.css in the `head` tag.
+
+```html
+<!-- WeiSen.css -->
+<link rel="stylesheet" href="src/css/WeiSen.css" />
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="src/css/custom.css"" />
+```
