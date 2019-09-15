@@ -22,8 +22,8 @@ It is because those method will return a `Promise` statement which need to be ha
 ```javascript
 async function startGame()
 {
-    WeiSen.say("Bernovel", "Hello mate!");
-    WeiSen.say("Joel", "Hey friend!");
+    await WeiSen.say("Bernovel", "Hello mate!");
+    await WeiSen.say("Joel", "Hey friend!");
 }
 ```
 
