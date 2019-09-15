@@ -1,11 +1,5 @@
 WeiSen make use of the awesome JavaScript `async`, `await` and `Promise` methods. Hence, there are some important workflow that you have to follow when working with WeiSen.js.
 
-```javascript
-WeiSen = new _WeiSen();
-```
-
-*I'm working on changing the codebase so that WeiSen would be a declared singleton class*.
-
 # Functions
 
 In order to be able to use most of `_WeiSen()` methods, you will have to declare an async function.  
