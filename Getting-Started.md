@@ -1,0 +1,46 @@
+# Requirement
+
+## HTML
+
+The HTML document must include *WeiSen.css* and *WeiSen.js* in the `head` tag.
+**Notes**: Remember to replace the path to the relative path.
+
+```html
+<!-- WeiSen.css -->
+<link rel="stylesheet" href="src/css/WeiSen.css" />
+
+<!-- WeiSen.js -->
+<script src="src/js/WeiSen.js"></script>
+```
+
+## JavaScript
+
+You can choose to write your visual novel through in-line JavaScript or external. The recommend way is through external.
+
+### External JavaScript
+
+1. Create a new JavaScript file (e.g. VisualNovel.js).
+2. Include the JavaScript file in the `head` tag of the HTML page with `async` attribute.
+```html
+<script src="VisualNovel.js" async></script>
+```
+3. Write your JavaScript in this file.
+
+### Example JavaScript
+
+```javascript
+WeiSen = new _WeiSen();
+startGame();
+
+async function startGame()
+{
+	preload();
+	
+	WeiSen.set_size("100vh", "100vw");
+	WeiSen.set_background("background.png");
+
+	JingSen = new Character("Jing Sen");
+	await JingSen.say("A very warm welcome developer!");
+	await JingSen.say("Thank you for choosing WenSen.js!.");
+}
+```
