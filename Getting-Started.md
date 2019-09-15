@@ -17,6 +17,8 @@ The HTML document must include *WeiSen.css* and *WeiSen.js* in the `head` tag.
 
 You can choose to write your visual novel through in-line JavaScript or external. The recommend way is through external.
 
+**Important**: Check out the [Workflow](https://github.com/tejaboy/weisen/wiki/Workflow) to have a better understanding for working with WeiSen.
+
 ### External JavaScript
 
 1. Create a new JavaScript file (e.g. VisualNovel.js).
