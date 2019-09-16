@@ -13,6 +13,16 @@ The HTML document must include *WeiSen.css* and *WeiSen.js* in the `head` tag.
 <script src="src/js/WeiSen.js"></script>
 ```
 
+Additionally, the document must have a `div` tag with id `game` given.
+
+```html
+<body>
+    <div id="game">
+    </div>
+</body>
+```
+Check [Example.htm](https://github.com/tejaboy/weisen/blob/master/examples/Example/Example.htm) for full HTML body.
+
 ## JavaScript
 
 You can choose to write your visual novel through in-line JavaScript or external. The recommend way is through external.
